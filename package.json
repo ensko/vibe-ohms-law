@@ -1,0 +1,9 @@
+{
+  "name": "vibe-ohms-law",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive Ohm's law visualizer with a local static server.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
